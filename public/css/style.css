@@ -1,0 +1,45 @@
+/* General body styling */
+body {
+    background: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar brand styling */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+/* Card shadow effect */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Form labels */
+label {
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn-primary, .btn-success {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* Alert boxes */
+.alert {
+    border-radius: 8px;
+}
+
+/* Centering login card on small screens */
+@media (max-width: 576px) {
+    .card {
+        margin-top: 20px;
+    }
+}
+
+/* Custom background gradient for the header */
+.navbar {
+    background: linear-gradient(90deg, #343a40, #495057);
+}
